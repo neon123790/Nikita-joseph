@@ -171,3 +171,33 @@ document.addEventListener('click', (e) => {
   history.replaceState(null, '', a.getAttribute('href'));
   target.setAttribute('tabindex', '-1'); target.focus({ preventScroll: true });
 });
+
+/* Case studies: the chapter list follows you. Recomputed on every scroll from where each
+   chapter actually sits, so fast scrolls, jumps and the back button never leave it stuck. */
+(() => {
+  const toc = document.querySelector('.cs-toc');
+  if (!toc) return;
+  const update = () => {
+    const links = [...toc.querySelectorAll('a[href^="#"]')];
+    if (!links.length) return;
+    const line = innerHeight * 0.35;
+    const atEnd = scrollY + innerHeight >= document.documentElement.scrollHeight - 4;
+    let cur = null, best = -Infinity;
+    links.forEach((a) => {
+      const t = document.getElementById(a.getAttribute('href').slice(1));
+      if (!t || !t.getClientRects().length) return;
+      const top = t.getBoundingClientRect().top;
+      // the chapter whose start you've most recently passed; at the very bottom, the last one
+      if ((top <= line || atEnd) && top >= best) { best = top; cur = a; }
+    });
+    links.forEach((a) => (a === cur ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+    toc.querySelectorAll('.has-sub').forEach((li) => li.classList.toggle('in', !!cur && li.contains(cur)));
+  };
+  const queue = () => update();
+  addEventListener('scroll', queue, { passive: true });
+  addEventListener('resize', queue);
+  addEventListener('load', queue);
+  // lists filled in later (after unlocking a story) are picked up too
+  new MutationObserver(queue).observe(toc, { childList: true, subtree: true });
+  queue();
+})();

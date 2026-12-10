@@ -352,22 +352,6 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   </script>
   <script>
-    // highlight the section you're reading in "On this page"
-    const links = [...document.querySelectorAll('.cs-toc a')];
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        if (!e.isIntersecting) return;
-        links.forEach((a) => a.removeAttribute('aria-current'));
-        // the deepest matching link is the current one; its group heading lights up too
-        const match = links.filter((a) => a.getAttribute('href') === '#' + e.target.id);
-        const cur = match[match.length - 1];
-        if (cur) { cur.setAttribute('aria-current', 'true'); cur.closest('.has-sub')?.classList.add('in'); }
-        document.querySelectorAll('.cs-toc .has-sub').forEach((li) => li.classList.toggle('in', !!cur && li.contains(cur)));
-      });
-    }, { rootMargin: '-30% 0px -60% 0px' });
-    document.querySelectorAll('.cs3 .cs-section').forEach((s) => io.observe(s));
-  </script>
-  <script>
     // tap to enlarge: an accessible viewer for screens and wireframes
     (() => {
       const dlg = document.querySelector('.viewer');
@@ -482,7 +466,7 @@
     })();
   </script>
   <script src="../theme.js?v=5"></script>
-  <script src="../header.js?v=17"></script>
+  <script src="../header.js?v=19"></script>
   <script>
     // the story animates in as you read, like the other case studies
     (() => {

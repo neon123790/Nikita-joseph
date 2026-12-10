@@ -2755,6 +2755,9 @@ dialog.aws .aws-info h3 { color: #f2f0ea; }
 .cp-ps-card .cp-ps-cols dt { border-bottom-color: color-mix(in srgb, var(--a) 22%, transparent); }
 .nda-content .cp-ps-card .cp-ps-cols li { color: #d8d8d8; }
 .pf .pf-phones5 .pf-phone-body img { background-image: none; background-color: #2b2b2b; }
+.viewer-bar .v-close { background-image: none; background-color: #242117; border-color: rgba(240, 240, 240, .16); color: #f4f4f4; }
+.viewer-bar .v-close svg { fill: none; stroke: currentColor; }
+.viewer-bar .v-close:focus-visible { outline-color: #838eed; }
 }
 
 /* objects keep light-mode colours */
@@ -2975,3 +2978,9 @@ html[data-theme="dark"] .cp-ps-card .cp-ps-cols dt { border-bottom-color: color-
 html[data-theme="dark"] .pf-lock-btn[aria-pressed="true"] { background-color: #f1ede6 !important; color: #1c1b20 !important; border-color: #f1ede6 !important; }
 /* Cockpit mobile screens: the filler under shorter screens stays white, like the screens themselves */
 html[data-theme="dark"] .pf .pf-phones5 .pf-phone-body img { background-color: #fff !important; }
+/* image viewer: light text, readable arrows and a clear Close button in dark mode */
+html[data-theme="dark"] .viewer, html[data-theme="dark"] .viewer figcaption { color: #ece8e1 !important; }
+html[data-theme="dark"] .viewer-bar button { color: #ece8e1 !important; }
+html[data-theme="dark"] .viewer-bar .v-close { background-color: #ffd65a !important; color: #1c1b20 !important; border-color: #ffd65a !important; }
+html[data-theme="dark"] .v-count { color: #c9c4cf !important; }
+html[data-theme="dark"] .viewer-bar .v-close:focus-visible { outline-color: #ffd65a !important; }

@@ -8463,3 +8463,14 @@ dialog.aws-art .aws-info h3 { font-size: 28px; }
 .viewer-bar .v-close svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
 .viewer-bar .v-close:focus-visible { outline: 3px solid #4f46e5; outline-offset: 2px; }
 @media (max-width: 760px) { .viewer { padding-top: 64px; } }
+
+/* career flight: stops you haven't reached are quieter, but never below readable contrast */
+.j-stop { opacity: .8; }
+.j-stop.is-past { opacity: .86; }
+.j-stop.is-current { opacity: 1; }
+/* the "your team" badge: a deeper pink so its white number stays readable */
+.j-stop .turn.line-badge[style*="#e64980"], .j-stop.j-next .turn.line-badge { background-color: #a61e4d !important; }
+/* Compass personas: the share pill is a shade deeper, so its white figure stays readable */
+.cp-ps .cp-ps-tag b { background-color: color-mix(in srgb, var(--a) 80%, #000) !important; }
+/* contents page: chapter numbers dark enough to read on the cream paper */
+.book .toc-n { color: #635e6e !important; }

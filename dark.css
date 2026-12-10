@@ -2758,6 +2758,9 @@ dialog.aws .aws-info h3 { color: #f2f0ea; }
 .viewer-bar .v-close { background-image: none; background-color: #242117; border-color: rgba(240, 240, 240, .16); color: #f4f4f4; }
 .viewer-bar .v-close svg { fill: none; stroke: currentColor; }
 .viewer-bar .v-close:focus-visible { outline-color: #838eed; }
+.j-stop .turn.line-badge[style*="#e64980"], .j-stop.j-next .turn.line-badge { background-color: #a61e4d !important; }
+.cp-ps .cp-ps-tag b { background-color: color-mix(in srgb, var(--a) 80%, #2b2b2b) !important; }
+.book .toc-n { color: #cccccc !important; }
 }
 
 /* objects keep light-mode colours */

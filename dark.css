@@ -2749,6 +2749,11 @@ dialog.aws .aws-info h3 { color: #f2f0ea; }
 }
 .foot-email .copy-tip { background-image: none; background-color: var(--ink, #2b2b2b); color: var(--bg, #ffffff); }
 .thumb-outcome { background-image: none; background-color: transparent; box-shadow: none; color: #e5e5e5; }
+.cs-section .content .cp-ps-q { color: var(--a); }
+.nda-content .cp-ps-sub { color: #c8c8c8; }
+.cs-section .content .cp-ps-tag { color: #c8c8c8; }
+.cp-ps-card .cp-ps-cols dt { border-bottom-color: color-mix(in srgb, var(--a) 22%, transparent); }
+.nda-content .cp-ps-card .cp-ps-cols li { color: #d8d8d8; }
 }
 
 /* objects keep light-mode colours */
@@ -2910,7 +2915,9 @@ html[data-theme="dark"] .cp-pf-art { background: radial-gradient(circle at 50% 4
 html[data-theme="dark"] .cp-pf-share b, html[data-theme="dark"] .cp-pf-h, html[data-theme="dark"] .cp-pf-q::before { color: color-mix(in srgb, var(--a) 70%, #fff) !important; }
 html[data-theme="dark"] .cp-sc-row b.n { background: #d9d5cf !important; color: #1f1b29 !important; }
 /* Compass v6 persona slides */
-html[data-theme="dark"] .cp-ps-card { background: linear-gradient(180deg, color-mix(in srgb, var(--a) 26%, #1e1c22) 0 64px, #1e1c22 64px) !important; border-color: color-mix(in srgb, var(--a) 30%, #34313a) !important; }
+/* persona cards: one even tint, like the light theme (the old header band cut through the share pill) */
+html[data-theme="dark"] .cp-ps-card { background: color-mix(in srgb, var(--a) 16%, #1e1c22) !important; border: 1px solid color-mix(in srgb, var(--a) 28%, #34313a) !important; }
+html[data-theme="dark"] .cp-ps-card .cp-ps-cols > div { background: rgba(14, 12, 18, .38) !important; }
 html[data-theme="dark"] .cp-ps-card h4, html[data-theme="dark"] .cp-ps-q, html[data-theme="dark"] .nda-content .cp-ps-card dd li { color: #ece8e1 !important; }
 html[data-theme="dark"] .cp-ps-tag, html[data-theme="dark"] .cp-ps-q span, html[data-theme="dark"] .cp-ps-new { color: #b9b4c0 !important; }
 html[data-theme="dark"] .cp-ps-new { background: color-mix(in srgb, var(--a) 14%, #1e1c22) !important; }
@@ -2919,7 +2926,6 @@ html[data-theme="dark"] .cp-ps-card dl > div { border-color: #34313a !important;
 html[data-theme="dark"] .cp-ps-card dd li::before { background: color-mix(in srgb, var(--a) 65%, #fff) !important; }
 
 /* Compass: mobile persona band, race-course dots and flag, whiteboard stays a (dimmed) whiteboard */
-@media (max-width: 760px) { html[data-theme="dark"] .cp-ps-card { background: linear-gradient(180deg, color-mix(in srgb, var(--a) 26%, #1e1c22) 0 54px, #1e1c22 54px) !important; } }
 html[data-theme="dark"] .cp-route li::before { box-shadow: 0 0 0 4px #1c1b19 !important; }
 html[data-theme="dark"] .cp-route li:nth-child(6)::before { box-shadow: 0 0 0 4px #1c1b19, 0 0 0 6px #7d9dff !important; }
 html[data-theme="dark"] .cp-route li::after { border-color: #7d9dff !important; }
@@ -2957,3 +2963,10 @@ html[data-theme="dark"] .rt-cp .base { fill: #9a94a3 !important; stroke: #9a94a3
 html[data-theme="dark"] .rt-cp .on { stroke: var(--c) !important; }
 html[data-theme="dark"] .rt-cp text { fill: #2c2836 !important; }
 html[data-theme="dark"] .rt-runner line { stroke: #e7e3ee !important; }
+/* Compass personas: name brightest, quote in the persona colour, everything else steps back */
+html[data-theme="dark"] .cp-ps-card h4 { color: #f6f3ee !important; }
+html[data-theme="dark"] .cp-ps-q { color: color-mix(in srgb, var(--a) 55%, #fff) !important; }
+html[data-theme="dark"] .nda-content .cp-ps-sub { color: #aaa5b3 !important; }
+html[data-theme="dark"] .cp-ps-tag { color: #9a95a3 !important; }
+html[data-theme="dark"] .nda-content .cp-ps-card .cp-ps-cols li { color: #cfcad6 !important; }
+html[data-theme="dark"] .cp-ps-card .cp-ps-cols dt { border-bottom-color: color-mix(in srgb, var(--a) 30%, transparent) !important; }

@@ -8450,3 +8450,9 @@ dialog.aws-art .aws-info h3 { font-size: 28px; }
 .cp-ps-card .cp-ps-cols dt { margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid color-mix(in srgb, var(--a) 22%, transparent); font-size: .68rem; letter-spacing: .1em; }
 .nda-content .cp-ps-card .cp-ps-cols li { font-size: .86rem !important; color: #4a4652; }
 @media (max-width: 560px) { .cp-ps-card h4 { font-size: 1.45rem; } .cp-ps-q { font-size: 1rem !important; } }
+
+/* Cockpit mobile screens: every phone the same length; shorter screens sit at the top on white, nothing cropped */
+.pf .pf-phones5 { align-items: start; }
+.pf .pf-phones5 .pf-phone-body img { aspect-ratio: 540 / 1263; height: auto; object-fit: contain; object-position: 50% 0; background: #fff; }
+/* phones: long call-to-action buttons wrap instead of pushing the page sideways */
+@media (max-width: 560px) { .ul-cta .btn, .ul-cta a.btn { white-space: normal !important; max-width: 100%; text-align: center; justify-content: center; line-height: 1.3; padding-top: 12px; padding-bottom: 12px; height: auto; } }

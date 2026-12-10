@@ -2754,6 +2754,7 @@ dialog.aws .aws-info h3 { color: #f2f0ea; }
 .cs-section .content .cp-ps-tag { color: #c8c8c8; }
 .cp-ps-card .cp-ps-cols dt { border-bottom-color: color-mix(in srgb, var(--a) 22%, transparent); }
 .nda-content .cp-ps-card .cp-ps-cols li { color: #d8d8d8; }
+.pf .pf-phones5 .pf-phone-body img { background-image: none; background-color: #2b2b2b; }
 }
 
 /* objects keep light-mode colours */
@@ -2972,3 +2973,5 @@ html[data-theme="dark"] .nda-content .cp-ps-card .cp-ps-cols li { color: #cfcad6
 html[data-theme="dark"] .cp-ps-card .cp-ps-cols dt { border-bottom-color: color-mix(in srgb, var(--a) 30%, transparent) !important; }
 /* Cockpit "Show numbers": the pressed button turns light in dark mode, so its label and lock go dark */
 html[data-theme="dark"] .pf-lock-btn[aria-pressed="true"] { background-color: #f1ede6 !important; color: #1c1b20 !important; border-color: #f1ede6 !important; }
+/* Cockpit mobile screens: the filler under shorter screens stays white, like the screens themselves */
+html[data-theme="dark"] .pf .pf-phones5 .pf-phone-body img { background-color: #fff !important; }

@@ -2748,10 +2748,7 @@ dialog.aws .aws-info h3 { color: #f2f0ea; }
 .foot-email::before { color: var(--muted); }
 }
 .foot-email .copy-tip { background-image: none; background-color: var(--ink, #2b2b2b); color: var(--bg, #ffffff); }
-.thumb-outcome { background-image: none; background-color: var(--bm, #242117); border-color: var(--stk-ink, rgba(240, 240, 240, .16)); box-shadow: 3px 3px 0 var(--stk-ink, rgba(0, 0, 0, .45)); color: #f4f4f4; }
-@media (max-width: 860px) {
-.thumb-outcome.is-inline { box-shadow: 2px 2px 0 var(--stk-ink, rgba(0, 0, 0, .45)); }
-}
+.thumb-outcome { background-image: none; background-color: transparent; box-shadow: none; color: #e5e5e5; }
 }
 
 /* objects keep light-mode colours */

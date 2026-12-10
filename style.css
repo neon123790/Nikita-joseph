@@ -8426,16 +8426,14 @@ dialog.aws-art .aws-info h3 { font-size: 28px; }
   .foot-email .copy-btn { width: 44px; height: 44px; }
 }
 .foot-email .copy-tip { background: var(--ink, #1f1b29); color: var(--bg, #fff); }
-/* home thumbnails: the case study's outcome as a sticker on the print's corner */
-.thumb-outcome { position: absolute; right: -14px; bottom: -16px; z-index: 3; margin: 0; padding: 6px 12px; max-width: calc(100% - 24px); background: var(--bm, #ffd65a); border: 2px solid var(--stk-ink, #14111c); border-radius: 8px; box-shadow: 3px 3px 0 var(--stk-ink, #14111c); font: 500 .8rem/1.35 var(--sans); color: #14111c; transform: rotate(-3deg); pointer-events: none; }
-.thumb-outcome b { font-weight: 800; font-size: .95rem; }
-@media (max-width: 560px) { .thumb-outcome { right: -6px; bottom: -14px; font-size: .74rem; padding: 5px 10px; } .thumb-outcome b { font-size: .88rem; } }
+/* home thumbnails: the case study's outcome, handwritten under the drawing */
+.thumb-outcome { position: static; margin: 12px 4px 0; padding: 0; background: none; border: 0; box-shadow: none; font: 400 1.05rem/1.35 "Kalam", "Bradley Hand", cursive; color: #2b2a4a; text-align: center; text-wrap: pretty; transform: rotate(-1deg); pointer-events: none; }
+.thumb-outcome b { font-weight: 700; }
 /* the drawings are hidden on narrow screens, so the outcome sits under the description there */
 .thumb-outcome.is-inline { display: none; }
 @media (max-width: 860px) {
-  .thumb-outcome.is-inline { display: inline-block; position: static; max-width: none; margin: 4px 0 18px 3px; transform: rotate(-1.5deg); box-shadow: 2px 2px 0 var(--stk-ink, #14111c); }
+  .thumb-outcome.is-inline { display: block; margin: 0 0 18px; text-align: left; font-size: 1rem; transform: rotate(-.6deg); }
 }
-.thumb-outcome .to-i { white-space: nowrap; }
 
 /* Notebook tags sit straight; lock sits beside the title */
 .journal .entry .num { transform: none !important; rotate: none !important; }

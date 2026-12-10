@@ -8338,6 +8338,8 @@ html.rh-motion .cp-hero-art .ca-route { animation: ca-route 2.4s linear infinite
 /* contents page: the number sits close to its story's name, leaving the name more room */
 .toc-go { grid-template-columns: 1.7em 1fr auto; column-gap: 4px; }
 .toc-k { margin-left: 10px; }
+/* contents page: room to breathe, and a taller book on laptops */
+@media (min-width: 861px) { .toc-go { padding: 14px 4px; } .book { min-height: 520px; } }
 @media (max-width: 860px) { .toc-mob .toc-go { grid-template-columns: 1.7em 1fr; } }
 /* page corner: no label, just a curled corner that peeks now and then so it reads as "flip me" */
 .j-flip-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; padding: 0; }

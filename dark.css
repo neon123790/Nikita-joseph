@@ -2363,6 +2363,8 @@ body:has(.proj-hero[style*="#a8dcd3"]) { --hl: #182120; }
 .gift-meta dd { color: #eeeeee; }
 .rv-photo.gn-sg { background-image: url(../images/genie/scribble.svg?v=1); background-color: transparent; }
 .gn .quad-photo { background-color: #1b1b19; }
+.sk-pd .sk-d.hi { stroke: #e2b23e; }
+.sk-pd .sk-d.p { stroke: #6b95ee; }
 .sg-clips a.clip { color: inherit; }
 .sg-clips a.clip:hover { box-shadow: 0 18px 28px -16px rgba(20, 17, 28, .5); }
 .sg-clips a.clip p:last-child { color: #f4ab78; }

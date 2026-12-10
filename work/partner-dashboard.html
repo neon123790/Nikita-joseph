@@ -7,7 +7,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta property="og:title" content="Partner Dashboard — Nikita Joseph">
+  <meta property="og:title" content="Partner Dashboard — a case study by Nikita Joseph">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nikita Joseph">
   <meta property="og:url" content="https://nikitaejoseph.com/work/partner-dashboard.html">
@@ -17,12 +17,12 @@
   <meta property="og:image:alt" content="Nikita’s sticker portrait beside a handwritten note: Hi, I’m Nikita! Senior UX Designer.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://nikitaejoseph.com/images/og-card.jpg?v=2">
-  <meta name="description" content="Partner Dashboard: Helping partners track clients, onboarding, earnings, tickets, and performance in one clear place. A case study by Nikita Joseph, Senior UX Designer.">
+  <meta name="description" content="Partner Dashboard at FYERS (2023): a redesign that turned raw numbers into a clear, visual dashboard for partners, with a new information architecture, a component kit and a clean handoff to engineering. A case study by Nikita Joseph.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script>try{if(localStorage.getItem('nj-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
-    <link rel="stylesheet" href="../style.css?v=445">
+    <link rel="stylesheet" href="../style.css?v=446">
     <link rel="stylesheet" href="../dark.css?v=83">
 </head>
 <body>
@@ -58,43 +58,307 @@
     </nav>
   </header>
 
+  <div class="read-progress" aria-hidden="true"><i></i></div>
   <main id="main">
-    <section class="cs-hero proj-hero" style="--proj:#bfdcff">
+    <section class="genie-hero2 proj-hero gn-hero pf-hero" style="--proj:#a9b8ff">
       <div class="wrap">
-        <a class="back-btn" href="../index.html#work"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>All work</span></a>
+        <div class="gh-panel">
+          <div class="gh-text">
+            <a class="back-btn" href="../index.html#work"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>All work</span></a>
+            <p class="label proj-kicker">Fintech · B2B dashboard · 2023</p>
             <div class="cs-titlerow"><h1>Partner Dashboard</h1></div>
-        <p class="label proj-kicker">Project 03</p>
-        <p class="lede">Helping partners track clients, onboarding, earnings, tickets, and performance in one clear place.</p>
-        <div class="tags"><span class="chip" style="--c:var(--p-cobalt)">B2B Dashboard</span><span class="chip" style="--c:var(--p-cobalt)">Operations UX</span><span class="chip" style="--c:var(--p-cobalt)">Shipped</span></div>
-
-        <dl class="cs-facts">
-          <div><dt>Role</dt><dd>UX Designer I</dd></div>
-          <div><dt>Company</dt><dd>FYERS</dd></div>
-          <div><dt>Timeline</dt><dd>2022 – 2023</dd></div>
-          <div><dt>Team</dt><dd>Designed with the CEO and CXO</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="wip" aria-labelledby="wip-title">
-      <div class="wip-tape" aria-hidden="true"><span>Case study in progress · Case study in progress · Case study in progress · Case study in progress · Case study in progress · Case study in progress</span></div>
-      <div class="wrap">
-        <div class="wip-card">
-          <p class="label">Work in progress</p>
-          <h2 class="h-split" id="wip-title">This story is <b>still being written.</b></h2>
-          <p>I’m putting together the full case study for Partner Dashboard: the problem, the research, the decisions that shaped it and what shipped. Check back soon, or ask me about it.</p>
-          <div class="wip-actions">
-            <a class="btn btn-primary" href="genie.html">Read the Genie case study <span class="arrow" aria-hidden="true">→</span></a>
-            <a class="btn btn-ghost" href="#contact">Ask me about it</a>
+            <p class="pf-lede">FYERS partners bring new clients to FYERS and earn a share of the brokerage. Their dashboard had the numbers but told them nothing. I redesigned it into a place that shows how their business is doing, and lets them talk to FYERS directly.</p>
           </div>
+          <figure class="gh-shot pf-hero-shot"><img src="../images/partner/dashboard.jpg?v=1" width="1370" height="1008" alt="The redesigned Partner Dashboard: a side menu, a summary strip with the quarter, total clients, revenue and brokerage, and charts for revenue, clients acquired, leads and conversion." loading="eager" fetchpriority="high"></figure>
+          <dl class="gh-facts gn-facts">
+            <div><dt>Role</dt><dd>UI/UX Designer: full redesign, visual design and developer handoff</dd></div>
+            <div><dt>Team</dt><dd>Co-designed with the CEO and CXO, under the lead product designer; four UI designers on illustrations and icons</dd></div>
+            <div><dt>Platform</dt><dd>Web</dd></div>
+            <div><dt>Tools</dt><dd>Figma</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
+    <div class="wrap cs-layout">
+      <nav class="cs-toc" aria-label="Chapters">
+        <details class="cs-toc-box" open><summary class="cs-toc-title"><svg class="bk-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Chapters</summary>
+        <ol><li><a href="#problem">Problem</a></li><li><a href="#process">Process</a></li><li><a href="#structure">Structure</a></li><li><a href="#glance">At a glance</a></li><li><a href="#screens">Every section</a></li><li><a href="#tickets">Talk to FYERS</a></li><li><a href="#components">Components</a></li><li><a href="#states">Empty &amp; help</a></li><li><a href="#handoff">Handoff</a></li><li><a href="#outcome">Outcome</a></li><li><a href="#reflect">Reflect</a></li></ol></details>
+      </nav>
+
+      <article class="cs-body cs3 pf sc sg pd">
+        <section class="rh-brief" aria-label="In short">
+          <dl>
+            <div><dt>What it is</dt><dd>FYERS partners are Authorised Persons and referral partners: people and firms who bring new clients to FYERS and earn a share of the brokerage those clients generate. The <b>Partner Dashboard</b> is their workspace. They add leads, follow each lead until the account opens, see their clients and earnings, and get help from FYERS.</dd></div>
+            <div><dt>The problem</dt><dd>In 2023 FYERS was just starting its partner programme. The dashboard was <b>raw numbers and tables</b>: no visual hierarchy, no clear navigation, and information scattered across the page. Partners complained to customer care and in support tickets that it was hard to use.</dd></div>
+            <div><dt>My part</dt><dd>I co-designed it with the <b>CEO and CXO</b>, under my lead product designer. I owned the <b>full redesign</b>: the information architecture, the visual design, the components and the edge cases. I worked with four UI designers on the illustrations, graphics and icons, then <b>handled the handoff to engineering</b> until the build matched the design.</dd></div>
+            <div><dt>The result</dt><dd>A dashboard that explains the numbers with visuals, and lets partners act: add a lead, find a client, check brokerage, or raise a ticket and follow it. The partner network grew from <b>about 150 to around 2k</b>.</dd></div>
+          </dl>
+        </section>
+        <ul class="rh-stats pf-stats">
+          <li style="--c:#e3e8ff"><b>13×</b><span>more partners, about 150 to around 2k</span></li>
+          <li style="--c:#dff5e8"><b>9</b><span>sections, each one click from the side menu</span></li>
+          <li style="--c:#fff1c7"><b>4</b><span>numbers that answer “how am I doing?”</span></li>
+          <li style="--c:#ffe3ec"><b>7</b><span>kinds of lead, from individual to NRI</span></li>
+        </ul>
+
+        <section class="cs-section" id="problem" aria-labelledby="h-problem">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">01</span>Problem</p>
+          <div class="content">
+            <h2 id="h-problem" class="cs-title">All Numbers, <mark>No Story</mark></h2>
+            <p class="rh-lead">Partners bring clients to FYERS and earn a share of the brokerage. <b>Their dashboard should tell them how that business is going.</b></p>
+            <p>The old one listed everything it knew in rows of raw data. A partner had to <mark class="hl">read every table to answer a simple question</mark>, like “Did I earn more this quarter?” or “Which of my leads opened an account?”</p>
+            <h3 class="cs-sub">Where we heard it</h3>
+            <p>The complaints came in through <mark class="hl">customer care calls and support tickets</mark>: partners found the platform hard to understand and hard to move around. Partners raised the same themes in public on the FYERS Community. They couldn’t see what they had earned, they weren’t sure of their own status, and they had no clear way to reach FYERS.</p>
+            <div class="clips pf-clips sg-clips">
+              <a class="clip" style="--r:-1.2deg" href="https://fyers.in/community/t/how-to-check-and-withdraw-referral-commission/17929" target="_blank" rel="noopener"><p class="clip-src">FYERS Community · Dec 2021</p><h3>A referral partner asks how to check and withdraw their commission</h3><p>Read the post <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></p></a>
+              <a class="clip" style="--r:1deg" href="https://fyers.in/community/t/regarding-partner-login/19833" target="_blank" rel="noopener"><p class="clip-src">FYERS Community · Sep 2023</p><h3>A partner is told they’re “not a partner” when they log in</h3><p>Read the post <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></p></a>
+            </div>
+            <div class="sg-duo">
+              <div class="sg-who" style="--c:#ffe3ec"><p class="sg-tag">Before</p><h3>A wall of data</h3><p>Numbers with no weight between them, no clear navigation, and features placed wherever there was room. Help was hard to find.</p></div>
+              <div class="sg-who" style="--c:#e3e8ff"><p class="sg-tag">The goal</p><h3>A business at a glance</h3><p>The most important numbers first, trends you can see, and every task one click away. Visual, centred on the partner, and seamless.</p></div>
+            </div>
+            <h3 class="cs-sub">Design principles</h3>
+            <ol class="sc-principles">
+              <li style="--c:#e3e8ff"><b>Summary first, detail on demand</b><span>Four headline numbers, then charts, then tables.</span></li>
+              <li style="--c:#dff5e8"><b>One home for each job</b><span>Leads, clients, earnings, brokerage, help, tickets and announcements each get their own section.</span></li>
+              <li style="--c:#fff1c7"><b>Show the trend, not just the total</b><span>Week by week, as bars or a line.</span></li>
+              <li style="--c:#ffe3ec"><b>Never a dead end</b><span>Empty pages say what to do next, and help opens beside the page you’re on.</span></li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="cs-section" id="process" aria-labelledby="h-process">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">02</span>Process</p>
+          <div class="content">
+            <h2 id="h-process" class="cs-title">How It <mark>Came Together</mark></h2>
+            <p class="rh-lead">I didn’t start with screens. <b>I started with what partners were complaining about</b>, and the people who could decide what the programme needed.</p>
+            <ol class="sg-path pd-path pd-path5" aria-label="The design process">
+              <li style="--c:#ffe3ec"><b>Listen</b><span>Customer care calls and support tickets from partners</span></li>
+              <li style="--c:#e3e8ff"><b>Co-design</b><span>With the CEO and CXO, and my lead product designer</span></li>
+              <li style="--c:#dff5e8"><b>Structure</b><span>Every feature sorted by the job a partner comes to do</span></li>
+              <li style="--c:#fff1c7"><b>Craft</b><span>Visuals, components and edge cases, with four UI designers</span></li>
+              <li style="--c:#e9e1ff"><b>Hand off</b><span>Final files, every state, and a check of the build</span></li>
+            </ol>
+            <h3 class="cs-sub">The decision that changed the brief</h3>
+            <p>The first idea was a cleaner page of numbers. I pushed for something bigger: <mark class="hl">a dashboard that communicates</mark>, and a place where partners can reach FYERS without leaving it.</p>
+            <div class="sg-duo">
+              <div class="sg-who" style="--c:#ffe3ec"><p class="sg-tag">A page of numbers</p><h3>Shows what happened</h3><p>Totals and tables. The partner works out what they mean, and calls customer care when something looks wrong.</p></div>
+              <div class="sg-who" style="--c:#e3e8ff"><p class="sg-tag">A dashboard that communicates</p><h3>Explains it, and lets you act</h3><p>Numbers with visuals that show the trend. <b>Tickets</b> with progress states and a confirmation. <b>Error and loading</b> screens for when things go wrong. And a <b>side sheet</b> that explains any term a partner doesn’t know.</p></div>
+            </div>
+            <h3 class="cs-sub">Made with the UI designers</h3>
+            <p>I collaborated with four UI designers on the illustrations, graphics, logo and icons. Each explored ideas on their own page in the Figma file, and <mark class="hl">we brought the strongest into the dashboard</mark>: the empty-state illustrations, the logo and the side-menu icons.</p>
+            <ul class="pd-ills" aria-label="Illustrations from the dashboard">
+              <li><img src="../images/partner/ill-1.jpg?v=1" width="328" height="290" alt="An illustration of a monitor showing a rising bar chart, a percent sign and a pie chart, with a plant beside it." loading="lazy"></li>
+              <li><img src="../images/partner/ill-2.jpg?v=1" width="328" height="290" alt="An illustration of a partner in a tie with a green tick, and a small client figure beside them." loading="lazy"></li>
+              <li><img src="../images/partner/ill-3.jpg?v=1" width="328" height="290" alt="An illustration of a browser window with a rising yellow area chart, a verified profile card with the FYERS logo, and a pie chart." loading="lazy"></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="cs-section" id="structure" aria-labelledby="h-structure">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">03</span>Structure</p>
+          <div class="content">
+            <h2 id="h-structure" class="cs-title">From One Long Page <mark>to a Clear Map</mark></h2>
+            <p class="rh-lead">Before drawing a single screen, I sorted everything the dashboard had to hold <b>by the job a partner comes to do</b>.</p>
+            <figure class="sc-draw draw pd-ia" aria-label="Before: one page of mixed tables. After: a side menu with nine sections grouped into three jobs. Track: Dashboard, Leads, Clients. Earn: Earnings, Brokerage. Get help: Help, Tickets and Announcements.">
+              <svg viewBox="0 0 760 300" role="img" aria-hidden="true"><defs><filter id="pencil-pd" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="5" result="g"/><feDisplacementMap in="SourceGraphic" in2="g" scale="1.4"/></filter></defs>
+                <g filter="url(#pencil-pd)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path pathLength="1" style="--d:0s" d="M20 30 H200 V280 H20 Z"/>
+                  <path pathLength="1" style="--d:.3s" d="M36 58 H184 M36 78 H150 M36 98 H184 M36 118 H120 M36 138 H184 M36 158 H160 M36 178 H184 M36 198 H140 M36 218 H184 M36 238 H110 M36 258 H170"/>
+                  <path pathLength="1" style="--d:.9s" d="M218 155 H290 M276 143 L290 155 L276 167"/>
+                  <path pathLength="1" style="--d:1.2s" d="M310 30 H350 V280 H310 Z"/>
+                  <path pathLength="1" style="--d:1.5s" d="M370 30 H740 V100 H370 Z"/>
+                  <path pathLength="1" style="--d:1.7s" d="M370 115 H740 V185 H370 Z"/>
+                  <path pathLength="1" style="--d:1.9s" d="M370 200 H740 V280 H370 Z"/>
+                  <path pathLength="1" style="--d:2.1s" d="M322 52 h16 M322 72 h16 M322 92 h16 M322 132 h16 M322 152 h16 M322 212 h16 M322 232 h16 M322 252 h16 M322 268 h16"/>
+                </g>
+                <g class="t"><text x="110" y="22" style="--d:.2s">before: one page</text><text x="330" y="22" style="--d:1.3s">menu</text><text x="555" y="60" style="--d:1.6s">Track: Dashboard · Leads · Clients</text><text x="555" y="155" style="--d:1.8s">Earn: Earnings · Brokerage</text><text x="555" y="235" style="--d:2s">Help: Help · Tickets · Announcements</text></g>
+              </svg>
+              <figcaption>Three jobs, one side menu</figcaption>
+            </figure>
+            <p>The side menu stays in the same place on every screen, with the open section highlighted. Each page starts with the same parts: a title, the partner’s <mark class="hl">Active</mark> status, and the main action on the right.</p>
+          </div>
+        </section>
+
+        <section class="cs-section" id="glance" aria-labelledby="h-glance">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">04</span>At a Glance</p>
+          <div class="content">
+            <h2 id="h-glance" class="cs-title">“How Am I Doing?” <mark>in One Look</mark></h2>
+            <p class="rh-lead">The home screen answers the partner’s first question <b>before they scroll</b>.</p>
+            <figure class="pf-shot sc-shot"><div class="pf-browser"><div class="pf-bar" aria-hidden="true"><i></i><i></i><i></i><span class="pf-url"><svg viewBox="0 0 16 16"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5"/><path d="M5.5 7V5.5a2.5 2.5 0 0 1 5 0V7"/></svg>FYERS · Partner Dashboard</span></div><div class="pf-view"><button class="zoom" type="button" aria-label="Enlarge: The dashboard home with the summary strip, a Weekly filter, and charts for revenue, clients acquired, leads and conversion."><img src="../images/partner/dashboard.jpg?v=1" width="1370" height="1008" alt="The dashboard home with the summary strip, a Weekly filter, and charts for revenue, clients acquired, leads and conversion." loading="lazy"></button><span class="sc-pin" style="--x:2.3%;--y:28%" aria-hidden="true">1</span><span class="sc-pin" style="--x:12%;--y:18.5%" aria-hidden="true">2</span><span class="sc-pin" style="--x:46%;--y:18.5%" aria-hidden="true">3</span><span class="sc-pin" style="--x:94.5%;--y:8.8%" aria-hidden="true">4</span><span class="sc-pin" style="--x:93%;--y:27.8%" aria-hidden="true">5</span><span class="sc-pin" style="--x:47.5%;--y:34.4%" aria-hidden="true">6</span><span class="sc-pin" style="--x:31%;--y:71.6%" aria-hidden="true">7</span><span class="sc-pin" style="--x:67.5%;--y:89%" aria-hidden="true">8</span></div></div><figcaption>The dashboard home, with sample data</figcaption></figure><ol class="sc-key"><li><b>Side menu:</b> nine sections, always in the same place</li><li><b>Duration:</b> the quarter you’re looking at</li><li><b>Headline numbers:</b> clients, revenue and brokerage, each with its own colour and icon</li><li><b>Add lead,</b> the main action, top right on every page</li><li><b>Weekly or monthly</b> view for every chart</li><li><b>Bars or a line,</b> the partner picks</li><li><b>NRI leads</b> and lead status, filtered in place</li><li><b>Conversion,</b> new: prospects split into clients and leads</li></ol>
+            <p>Each measure keeps <mark class="hl">one colour everywhere</mark>: yellow for revenue, green for clients, violet for leads. After a few visits, partners read the charts by colour before they read the labels.</p>
+            <h3 class="cs-sub">Two decisions behind the charts</h3>
+            <div class="sg-duo">
+              <div class="sg-who" style="--c:#fff1c7"><p class="sg-tag">From the CEO</p><h3>Bars or a line, the partner chooses</h3><p>I had designed bar charts. The CEO pointed out that some partners read a trend better as a line, and that it depends on the person. That was a fair point. Instead of picking one for everyone, I added a <b>toggle on every chart card</b>, so each partner sees the chart the way they think.</p></div>
+              <div class="sg-who" style="--c:#dff5e8"><p class="sg-tag">My call</p><h3>Show the conversion rate</h3><p>The old dashboard never told partners how many of their prospects became clients, which is the number that shows whether their effort is paying off. I added a <b>conversion donut</b>: prospects in the middle, split into clients and leads.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="cs-section" id="screens" aria-labelledby="h-screens">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">05</span>Every Section</p>
+          <div class="content">
+            <h2 id="h-screens" class="cs-title">One Pattern, <mark>Every Page</mark></h2>
+            <p class="rh-lead">Leads, clients and brokerage are long lists. <b>They share one table layout, so learning one teaches all of them.</b></p>
+            <div class="pf-tabs" data-name="sections"><div class="pf-tabbar" role="tablist" aria-label="Dashboard sections"><button type="button" role="tab" aria-selected="true" data-k="0">Leads</button><button type="button" role="tab" aria-selected="false" data-k="1">Clients</button><button type="button" role="tab" aria-selected="false" data-k="2">Brokerage</button><button type="button" role="tab" aria-selected="false" data-k="3">Help</button><button type="button" role="tab" aria-selected="false" data-k="4">Announcements</button></div><div class="pf-browser"><div class="pf-bar" aria-hidden="true"><i></i><i></i><i></i><span class="pf-url"><svg viewBox="0 0 16 16"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5"/><path d="M5.5 7V5.5a2.5 2.5 0 0 1 5 0V7"/></svg>FYERS · Partner Dashboard</span></div><div class="pf-view"><div class=pf-stackimg><img src="../images/partner/leads.jpg?v=1" width="1370" height="1008" alt="Leads: filters for status and dates, a search by name, phone or email, an NRI toggle, and a table of leads with status, created date and last updated." loading="lazy" class="on" data-k="0"><img src="../images/partner/clients.jpg?v=1" width="1370" height="1008" alt="Clients: total and activated clients at the top, then a table with client ID, last traded date, created date and activated date." loading="lazy" data-k="1"><img src="../images/partner/brokerage.jpg?v=1" width="1370" height="1008" alt="Brokerage: total brokerage, partner brokerage and number of clients, then brokerage generated per client, with a range filter and search." loading="lazy" data-k="2"><img src="../images/partner/help.jpg?v=1" width="1370" height="1008" alt="Help: a Partner Enablement Gallery banner, FAQ topics on the left, a search box and questions about payouts, accounts and login." loading="lazy" data-k="3"><img src="../images/partner/announcements.jpg?v=1" width="1370" height="1008" alt="Announcements: an empty state saying No Announcements Yet, with links to the Noticeboard and Webinars on the right." loading="lazy" data-k="4"></div></div></div><p class="pf-tabcap" aria-live="polite"><span data-k="0"><b>Leads:</b> every lead’s stage in words (account opened, activation pending, client activated), with filters that stay in view.</span><span data-k="1" hidden><b>Clients:</b> two numbers on top, total and activated, then the details underneath.</span><span data-k="2" hidden><b>Brokerage:</b> what the partner earned and from whom, by financial year and date range.</span><span data-k="3" hidden><b>Help:</b> answers grouped by payout, account and dashboard, and searchable.</span><span data-k="4" hidden><b>Announcements:</b> updates from FYERS in one place, with the noticeboard and webinars beside them.</span></p></div>
+          </div>
+        </section>
+
+        <section class="cs-section" id="tickets" aria-labelledby="h-tickets">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">06</span>Talk to FYERS</p>
+          <div class="content">
+            <h2 id="h-tickets" class="cs-title">A Ticket You Can <mark>Actually Follow</mark></h2>
+            <p class="rh-lead">Before, a partner with a problem called customer care and waited. <b>Now they raise a ticket from the dashboard and watch it move.</b></p>
+            <figure class="pf-shot sc-shot"><div class="pf-browser"><div class="pf-bar" aria-hidden="true"><i></i><i></i><i></i><span class="pf-url"><svg viewBox="0 0 16 16"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5"/><path d="M5.5 7V5.5a2.5 2.5 0 0 1 5 0V7"/></svg>FYERS · Partner Dashboard</span></div><div class="pf-view"><button class="zoom" type="button" aria-label="Enlarge: Tickets: a status filter, a Create ticket button, and a table of tickets with title, ticket number, dates and a Resolved, In progress or On hold label."><img src="../images/partner/tickets-list.jpg?v=1" width="1370" height="1004" alt="Tickets: a status filter, a Create ticket button, and a table of tickets with title, ticket number, dates and a Resolved, In progress or On hold label." loading="lazy"></button><span class="sc-pin" style="--x:15%;--y:16%" aria-hidden="true">1</span><span class="sc-pin" style="--x:91%;--y:16%" aria-hidden="true">2</span><span class="sc-pin" style="--x:47%;--y:26.8%" aria-hidden="true">3</span><span class="sc-pin" style="--x:93.5%;--y:32.4%" aria-hidden="true">4</span></div></div><figcaption>Tickets, with sample data</figcaption></figure><ol class="sc-key"><li><b>Filter</b> by status</li><li><b>Create ticket,</b> always in the same place</li><li><b>A ticket number</b> to quote, on every ticket</li><li><b>Status in words and colour:</b> in progress, on hold, resolved</li></ol>
+            <div class="pd-pair tall pd-trio">
+              <figure class="pf-shot sc-shot"><button class="zoom" type="button" aria-label="Enlarge: The Create Ticket side sheet: a ticket title, a description, a drag-and-drop upload for a PDF or JPG up to 5 MB, and Submit and Cancel buttons."><img src="../images/partner/ticket-create.jpg?v=1" width="436" height="940" alt="The Create Ticket side sheet: a ticket title, a description, a drag-and-drop upload for a PDF or JPG up to 5 MB, and Submit and Cancel buttons." loading="lazy"></button><figcaption>Raise it beside the page you’re on</figcaption></figure>
+              <div class="pd-stack">
+                <figure class="pf-shot sc-shot"><button class="zoom" type="button" aria-label="Enlarge: Ticket details with the ticket number and an In progress label, the partner’s description and two attached files."><img src="../images/partner/ticket-progress.jpg?v=1" width="428" height="368" alt="Ticket details with the ticket number and an In progress label, the partner’s description and two attached files." loading="lazy"></button><figcaption>In progress</figcaption></figure>
+                <figure class="pf-shot sc-shot"><button class="zoom" type="button" aria-label="Enlarge: The same ticket, now with an On hold label."><img src="../images/partner/ticket-hold.jpg?v=1" width="428" height="368" alt="The same ticket, now with an On hold label." loading="lazy"></button><figcaption>On hold</figcaption></figure>
+              </div>
+            </div>
+            <h3 class="cs-sub">Designed for when it goes wrong</h3>
+            <p>Every ticket ends in a <mark class="hl">confirmation</mark>, so a partner knows it reached FYERS. I drew the other outcomes as their own screens too: a ticket that failed to send, an error, and the loading state in between. Nobody is left staring at a spinner or wondering whether it worked.</p>
+          </div>
+        </section>
+
+        <section class="cs-section" id="components" aria-labelledby="h-components">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">07</span>Components</p>
+          <div class="content">
+            <h2 id="h-components" class="cs-title">Built From <mark>a Small Kit</mark></h2>
+            <p class="rh-lead">Every screen is made from the same handful of parts. <b>Try them: they behave the way they do in the product.</b></p>
+            <div class="pd-kit" aria-label="Interactive component samples">
+              <div class="pd-card pd-stats">
+                <p class="pd-cap">Summary strip</p>
+                <div class="pd-statrow">
+                  <div class="pd-stat"><span class="pd-ico g" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6M15.5 5.2a3 3 0 0 1 0 5.6M17.5 14.6c1.6.6 2.7 2 3 4.4"/></svg></span><span><small>Total no. of clients</small><b data-to="750">750</b></span></div>
+                  <div class="pd-stat"><span class="pd-ico y" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="10" cy="7" rx="6" ry="2.6"/><path d="M4 7v5c0 1.4 2.7 2.6 6 2.6s6-1.2 6-2.6V7M4 12v5c0 1.4 2.7 2.6 6 2.6"/><circle cx="17" cy="16" r="3.6"/></svg></span><span><small>Total revenue</small><b data-to="1.25" data-pre="₹" data-post="L">₹1.25L</b></span></div>
+                  <div class="pd-stat"><span class="pd-ico r" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 14l6-6M9.5 8.5h.01M14.5 13.5h.01"/></svg></span><span><small>Total brokerage</small><b data-to="1.25" data-pre="₹" data-post="L">₹1.25L</b></span></div>
+                </div>
+              </div>
+
+              <div class="pd-card pd-chart">
+                <div class="pd-chead">
+                  <p class="pd-cap">Chart card</p>
+                  <div class="pd-seg" role="radiogroup" aria-label="Chart type">
+                    <button type="button" role="radio" aria-checked="true" data-v="bar" aria-label="Bars"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13V8M8 13V3M13 13V6"/></svg></button>
+                    <button type="button" role="radio" aria-checked="false" data-v="line" aria-label="Line"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 12l4-4 3 2 5-6"/></svg></button>
+                  </div>
+                </div>
+                <div class="pd-plot" data-v="bar">
+                  <svg viewBox="0 0 300 120" aria-label="Revenue by week, sample data: weeks 1 to 6 rise to a peak in week 4." role="img">
+                    <g class="pd-bars"><rect x="18" y="86" width="26" height="30" rx="3"/><rect x="66" y="70" width="26" height="46" rx="3"/><rect x="114" y="76" width="26" height="40" rx="3"/><rect x="162" y="18" width="26" height="98" rx="3"/><rect x="210" y="58" width="26" height="58" rx="3"/><rect x="258" y="76" width="26" height="40" rx="3"/></g>
+                    <polyline class="pd-line" pathLength="1" points="31,86 79,70 127,76 175,18 223,58 271,76"/>
+                    <g class="pd-dots"><circle cx="31" cy="86" r="4"/><circle cx="79" cy="70" r="4"/><circle cx="127" cy="76" r="4"/><circle cx="175" cy="18" r="4"/><circle cx="223" cy="58" r="4"/><circle cx="271" cy="76" r="4"/></g>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="pd-card pd-status">
+                <p class="pd-cap">Partner status</p>
+                <button type="button" class="pd-chip" aria-pressed="true"><i aria-hidden="true"></i><span>Active</span></button>
+                <p class="pd-hint" aria-live="polite">You are active and generating revenue.</p>
+              </div>
+
+              <div class="pd-card pd-types">
+                <p class="pd-cap">Lead type</p>
+                <div class="pd-pills" role="radiogroup" aria-label="Lead type">
+                  <button type="button" role="radio" aria-checked="true">Individual</button><button type="button" role="radio" aria-checked="false">Corporate</button><button type="button" role="radio" aria-checked="false">HUF</button><button type="button" role="radio" aria-checked="false">LLP</button><button type="button" role="radio" aria-checked="false">Partnership firm</button><button type="button" role="radio" aria-checked="false">Sub-broker</button><button type="button" role="radio" aria-checked="false">NRI</button>
+                </div>
+              </div>
+
+              <div class="pd-card pd-faq">
+                <p class="pd-cap">Help row</p>
+                <details><summary>When will the brokerage be released?<i aria-hidden="true"></i></summary><p>On or before the 10th of every month. If the 10th is a holiday, on the next business day.</p></details>
+              </div>
+            </div>
+            <p>Every part has its states drawn out: default, hover, selected, empty, loading and error. Charts come in <mark class="hl">bar and line versions for each measure</mark>, so engineering never had to guess how one should look.</p>
+          </div>
+        </section>
+
+        <section class="cs-section" id="states" aria-labelledby="h-states">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">08</span>Empty &amp; Help</p>
+          <div class="content">
+            <h2 id="h-states" class="cs-title">No Dead Ends, <mark>Even on Day One</mark></h2>
+            <p class="rh-lead">The programme was new, so most partners started with nothing on their dashboard. <b>An empty screen had to feel like a start, not an error.</b></p>
+            <div class="pd-pair">
+              <figure class="pf-shot sc-shot"><button class="zoom" type="button" aria-label="Enlarge: A new partner’s dashboard: the summary strip at zero, an illustration, and the message Great! You have selected the Revenue Based Plan for this quarter, with an Add lead button."><img src="../images/partner/abp.jpg?v=1" width="1370" height="1008" alt="A new partner’s dashboard: the summary strip at zero, an illustration, and the message Great! You have selected the Revenue Based Plan for this quarter, with an Add lead button." loading="lazy"></button><figcaption>Day one: the next step, not a blank chart</figcaption></figure>
+              <figure class="pf-shot sc-shot"><button class="zoom" type="button" aria-label="Enlarge: Tickets with no tickets yet: an illustration, No tickets to show!, and a Create ticket button."><img src="../images/partner/tickets.jpg?v=1" width="1370" height="1008" alt="Tickets with no tickets yet: an illustration, No tickets to show!, and a Create ticket button." loading="lazy"></button><figcaption>Every empty page has one clear action</figcaption></figure>
+            </div>
+            <h3 class="cs-sub">Help and actions slide in beside the page</h3>
+            <p>Terms like <i>lead stage</i> or <i>duration</i> are explained in a side sheet that opens from the ⓘ next to each title. Adding a lead works the same way, so <mark class="hl">partners never lose the page they were on</mark>.</p>
+            <div class="pd-pair tall">
+              <figure class="pf-shot sc-shot"><button class="zoom" type="button" aria-label="Enlarge: The Help side sheet for the dashboard: What is Dashboard?, then keywords such as Client Acquired, Lead Stage, Growth, Duration, Active and Inactive, each explained."><img src="../images/partner/sidesheet.jpg?v=2" width="403" height="952" alt="The Help side sheet for the dashboard: What is Dashboard?, then keywords such as Client Acquired, Lead Stage, Growth, Duration, Active and Inactive, each explained." loading="lazy"></button><figcaption>Help for this page, in plain words</figcaption></figure>
+              <figure class="pf-shot sc-shot"><button class="zoom" type="button" aria-label="Enlarge: The Add Lead side sheet: lead type pills, first and last name, mobile and WhatsApp number with a Same as above toggle, notes, and Cancel and Submit buttons."><img src="../images/partner/addlead.jpg?v=1" width="446" height="952" alt="The Add Lead side sheet: lead type pills, first and last name, mobile and WhatsApp number with a Same as above toggle, notes, and Cancel and Submit buttons." loading="lazy"></button><figcaption>Add a lead without leaving the page</figcaption></figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="cs-section" id="handoff" aria-labelledby="h-handoff">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">09</span>Handoff</p>
+          <div class="content">
+            <h2 id="h-handoff" class="cs-title">What Shipped <mark>Matched the Design</mark></h2>
+            <p class="rh-lead">A redesign only counts once it’s built. <b>I handled the handoff to engineering, and stayed with it until the product matched the file.</b></p>
+            <ol class="sg-path pd-path" aria-label="How the handoff worked">
+              <li style="--c:#e3e8ff"><b>One source</b><span>A “Final for developers” page, kept apart from work in progress</span></li>
+              <li style="--c:#dff5e8"><b>A component kit</b><span>Menu, dashboard, leads, tickets and announcements, each with its states</span></li>
+              <li style="--c:#fff1c7"><b>Every state</b><span>Filled, empty, filtered, success, failed and error screens drawn out</span></li>
+              <li style="--c:#ffe3ec"><b>Design review</b><span>Built screens checked against the file before release</span></li>
+            </ol>
+            <p>Engineers worked from one page of final screens. Shared parts lived in one component file, so a change to a card or a chip <mark class="hl">reached every screen at once</mark>. Ticket outcomes (success, failed and error) each had their own drawn screen, so nothing was left to guess.</p>
+            <p>That meant <b>no design drift</b>: the dashboard partners used looked like the one we designed, and new features could ship on the same parts without starting over.</p>
+          </div>
+        </section>
+
+        <section class="cs-section" id="outcome" aria-labelledby="h-outcome">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">10</span>Outcome</p>
+          <div class="content">
+            <h2 id="h-outcome" class="cs-title">A Dashboard <mark>That Grew With the Programme</mark></h2>
+            <dl class="rh-rows">
+              <div><dt>Partners</dt><dd>The network grew from about 150 partners to around 2k on this dashboard.</dd></div>
+              <div><dt>Clarity</dt><dd>Clients, revenue and brokerage up top, with trends a partner can read in one look.</dd></div>
+              <div><dt>Self-serve</dt><dd>Help, tickets and announcements in the dashboard, beside the numbers they explain.</dd></div>
+              <div><dt>Build</dt><dd>A shared component kit, so new features ship without design drift.</dd></div>
+            </dl>
+            <p class="rh-lead">Partners went from reading tables <b>to seeing their business, and knowing what to do next.</b></p>
+          </div>
+        </section>
+
+        <section class="cs-section" id="reflect" aria-labelledby="h-reflect">
+          <p class="cs-kicker" aria-hidden="true"><span class="cs-num">11</span>Reflect</p>
+          <div class="content">
+            <h2 id="h-reflect" class="cs-title">What <mark>I Learned</mark></h2>
+            <dl class="rh-rows sc-learn">
+              <div><dt>Structure before style</dt><dd>The visual design only worked because the information architecture was sorted first. Colour can’t fix a page that puts things in the wrong place.</dd></div>
+              <div><dt>Empty is the first impression</dt><dd>For a new programme, the empty state is the screen most partners see first. It deserved as much care as the full dashboard.</dd></div>
+              <div><dt>Handoff is part of design</dt><dd>Drawing every state and checking the build is what kept the shipped product true to the design.</dd></div>
+            </dl>
+            <p class="sc-note">This is a retrospective review. Screens use sample data, and names, IDs and numbers are made up.</p>
+            <blockquote class="ul-close">Numbers tell partners what happened. <mark>The design tells them what to do next.</mark></blockquote>
+            <p class="ul-cta"><a class="btn btn-primary" href="mailto:nikkijoseph1998@gmail.com?subject=Let%E2%80%99s%20walk%20through%20the%20Partner%20Dashboard">Want to walk through the screens? Let’s talk <span class="arrow" aria-hidden="true">→</span></a></p>
+          </div>
+        </section>
+      </article>
+    </div>
+    <dialog class="viewer" aria-label="Image viewer">
+      <figure><div class="v-pan"><img alt=""></div><figcaption></figcaption><span class="v-tip">Drag the image to look around.</span></figure>
+      <div class="viewer-bar">
+        <button type="button" class="v-prev" aria-label="Previous image">←</button>
+        <span class="v-count" aria-live="polite"></span>
+        <button type="button" class="v-next" aria-label="Next image">→</button>
+        <button type="button" class="v-close" aria-label="Close image viewer">Close ✕</button>
+      </div>
+    </dialog>
+
+    <button class="sec-fab" type="button" aria-haspopup="dialog" aria-controls="sec-sheet"><svg class="bk-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Chapters</button>
+    <dialog class="sec-sheet" id="sec-sheet" aria-label="Jump to a chapter"><p class="sec-sheet-title"><svg class="bk-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Chapters</p><ol></ol></dialog>
+
+
     <nav class="cs-next" aria-label="Next project">
       <div class="wrap">
-        <a class="cs-next-card" href="genie.html" style="--nc:#bfe9d3">
-          <span class="cs-next-txt"><small>Next project</small><strong>Genie</strong><em>Search that understands what you mean.</em></span>
+        <a class="cs-next-card" href="scorecard.html" style="--nc:#ffc2d1">
+          <span class="cs-next-txt"><small>Next project</small><strong>The Scorecard</strong><em>A daily scorecard that shows profit, loss, and rewards at a glance.</em></span>
           <span class="cs-next-go" aria-hidden="true">→</span>
         </a>
       </div>
@@ -139,7 +403,314 @@
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
   </script>
+  <script>
+    // highlight the section you're reading in "On this page"
+    const links = [...document.querySelectorAll('.cs-toc a')];
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        links.forEach((a) => a.removeAttribute('aria-current'));
+        // the deepest matching link is the current one; its group heading lights up too
+        const match = links.filter((a) => a.getAttribute('href') === '#' + e.target.id);
+        const cur = match[match.length - 1];
+        if (cur) { cur.setAttribute('aria-current', 'true'); cur.closest('.has-sub')?.classList.add('in'); }
+        document.querySelectorAll('.cs-toc .has-sub').forEach((li) => li.classList.toggle('in', !!cur && li.contains(cur)));
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    document.querySelectorAll('.cs3 .cs-section').forEach((s) => io.observe(s));
+  </script>
+  <script>
+    // tap to enlarge: an accessible viewer for screens and wireframes
+    (() => {
+      const dlg = document.querySelector('.viewer');
+      const items = [...document.querySelectorAll('.zoom')];
+      if (!dlg || !items.length) return;
+      const img = dlg.querySelector('img'), cap = dlg.querySelector('figcaption'), count = dlg.querySelector('.v-count');
+      let i = 0, opener = null;
+      let group = items; // the images of one section: wireframes or final screens
+      const show = (n) => {
+        i = (n + group.length) % group.length;
+        const src = group[i].querySelector('img');
+        img.src = src.currentSrc || src.src; img.alt = src.alt;
+        cap.textContent = group[i].closest('figure').querySelector('figcaption')?.textContent || '';
+        count.textContent = `${i + 1} of ${group.length}`;
+        // on phones the image is larger than the screen: start on the Genie panel (right side)
+        const pan = dlg.querySelector('.v-pan');
+        const toPanel = () => { pan.scrollLeft = pan.scrollWidth; };
+        img.complete ? requestAnimationFrame(toPanel) : img.addEventListener('load', toPanel, { once: true });
+      };
+      items.forEach((b) => b.addEventListener('click', () => {
+        opener = b; group = [...b.closest('section').querySelectorAll('.zoom')];
+        show(group.indexOf(b)); dlg.showModal(); dlg.querySelector('.v-close').focus();
+      }));
+      dlg.querySelector('.v-prev').addEventListener('click', () => show(i - 1));
+      dlg.querySelector('.v-next').addEventListener('click', () => show(i + 1));
+      dlg.querySelector('.v-close').addEventListener('click', () => dlg.close());
+      dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+      dlg.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') show(i + 1); if (e.key === 'ArrowLeft') show(i - 1); });
+      dlg.addEventListener('close', () => opener && opener.focus());
+    })();
+    // reading progress, and the contents list collapses on small screens
+    (() => {
+      const bar = document.querySelector('.read-progress i');
+      const onScroll = () => { const h = document.documentElement; bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%'; };
+      onScroll(); addEventListener('scroll', onScroll, { passive: true });
+      const box = document.querySelector('.cs-toc-box');
+      if (box && matchMedia('(max-width: 900px)').matches) box.open = false;
+      else if (box) box.querySelector('summary').addEventListener('click', (e) => e.preventDefault()); // always open on desktop
+    })();
+  </script>
+  <script>
+    // phones: a floating "Sections" button opens a quick-jump list (like a food-app menu)
+    (() => {
+      const fab = document.querySelector('.sec-fab'), sheet = document.querySelector('.sec-sheet');
+      if (!fab || !sheet) return;
+      const list = sheet.querySelector('ol');
+      list.innerHTML = [...document.querySelectorAll('.cs3 .cs-section')].map((s) => {
+        const name = (s.querySelector('.cs-kicker')?.textContent || '').replace(/^\d+/, '').trim();
+        return `<li><a href="#${s.id}">${name}</a></li>`;
+      }).join('');
+      fab.addEventListener('click', () => {
+        const cur = document.querySelector('.cs-toc a[aria-current="true"]')?.getAttribute('href');
+        list.querySelectorAll('a').forEach((a) => a.toggleAttribute('aria-current', a.getAttribute('href') === cur));
+        sheet.showModal();
+        (list.querySelector('[aria-current]') || list.querySelector('a')).focus();
+      });
+      list.addEventListener('click', (e) => { if (e.target.closest('a')) sheet.close(); });
+      sheet.addEventListener('click', (e) => { if (e.target === sheet) sheet.close(); });
+      sheet.addEventListener('close', () => fab.focus({ preventScroll: true }));
+      const onScroll = () => {
+        const end = document.querySelector('.cs-next')?.getBoundingClientRect().top ?? 1e9;
+        fab.classList.toggle('on', window.scrollY > 500 && end > window.innerHeight);
+      };
+      addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    })();
+  </script>
+  <script>
+    (() => {
+      const f = document.querySelector('.gn-facts'); if (!f) return;
+      if (!('IntersectionObserver' in window)) { f.classList.add('in'); return; }
+      const io = new IntersectionObserver((es) => { if (es[0].isIntersecting) { f.classList.add('in'); io.disconnect(); } }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
+      io.observe(f);
+    })();
+  </script>
+  <script>
+    // survey beads fill in when the section scrolls into view; the number counts up with them
+    (() => {
+      const list = document.querySelector('.cs-dots.fill');
+      if (!list) return;
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const cards = [...list.children].map((li) => {
+        const on = [...li.querySelectorAll('.dotgrid i.on')];
+        on.sort((a, b) => b.offsetTop - a.offsetTop || a.offsetLeft - b.offsetLeft).forEach((d, k) => d.style.setProperty('--k', k));
+        const num = li.querySelector('strong'); return { num, end: parseInt(num.textContent, 10) };
+      });
+      if (still) { list.classList.add('in'); return; }
+      cards.forEach((c) => (c.num.textContent = '0%'));
+      new IntersectionObserver((es, io) => es.forEach((e) => {
+        if (!e.isIntersecting) return; io.disconnect(); list.classList.add('in');
+        const t0 = performance.now(), dur = 1300;
+        const tick = (t) => { const p = Math.min(1, (t - t0) / dur), ez = 1 - Math.pow(1 - p, 3);
+          cards.forEach((c) => (c.num.textContent = Math.round(c.end * ez) + '%')); if (p < 1) requestAnimationFrame(tick); };
+        requestAnimationFrame(tick);
+      }), { threshold: 0.35 }).observe(list);
+    })();
+    // numbers count up, drawings draw themselves in, meters fill, as each scrolls into view
+    (() => {
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const watch = (els, fn, opts) => { if (still || !('IntersectionObserver' in window)) { els.forEach((e) => fn(e, true)); return; }
+        const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { fn(e.target, false); io.unobserve(e.target); } }), opts || { rootMargin: '0px 0px -12% 0px' });
+        els.forEach((e) => io.observe(e)); };
+      watch(document.querySelectorAll('.draw, .rv-meters, .sc-grow'), (el) => el.classList.add('in'));
+      const nums = [...document.querySelectorAll('.rh-stats b')].map((b) => { const m = b.textContent.match(/^(\D*)([\d,]+)(.*)$/); return m && { b, pre: m[1], end: +m[2].replace(/,/g, ''), post: m[3], txt: b.textContent }; }).filter(Boolean);
+      if (still) return;
+      nums.forEach((n) => { n.b.style.minWidth = n.b.offsetWidth + 'px'; });
+      watch(nums.map((n) => n.b), (b) => {
+        const n = nums.find((x) => x.b === b), t0 = performance.now(), dur = 1100;
+        const tick = (t) => { const p = Math.min(1, (t - t0) / dur), ez = 1 - Math.pow(1 - p, 3);
+          b.textContent = p < 1 ? n.pre + Math.round(n.end * ez).toLocaleString('en-IN') + n.post : n.txt; if (p < 1) requestAnimationFrame(tick); };
+        requestAnimationFrame(tick);
+      }, { threshold: .6 });
+    })();
+  </script>
+  <script>
+    document.querySelectorAll('.pf-tabs').forEach((box) => {
+      const bar = box.querySelector('.pf-tabbar'), btns = [...box.querySelectorAll('[role="tab"]')], imgs = [...box.querySelectorAll('.pf-stackimg img')], caps = [...box.querySelectorAll('.pf-tabcap span')];
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      // previous / next buttons and a counter under the screen
+      const nav = document.createElement('div');
+      nav.className = 'pf-tabnav';
+      nav.innerHTML = '<span class="pf-tabnum" aria-hidden="true"></span><button type="button" class="pf-step" aria-label="Previous screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><button type="button" class="pf-step" aria-label="Next screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button>';
+      box.querySelector('.pf-browser').after(nav);
+      const num = nav.querySelector('.pf-tabnum');
+      // a line slides under the open tab; the edges fade when more tabs are hidden
+      const line = document.createElement('span'); line.className = 'pf-tabline'; line.setAttribute('aria-hidden', 'true'); bar.appendChild(line);
+      const place = () => { const b = btns[cur], first = b === btns[0]; const x = b.offsetLeft + (first ? parseFloat(getComputedStyle(b).paddingLeft) : 14), w = b.offsetWidth - (first ? parseFloat(getComputedStyle(b).paddingLeft) : 14) - 14; line.style.width = w + 'px'; line.style.transform = 'translateX(' + x + 'px)'; };
+      const edges = () => { bar.classList.toggle('more-l', bar.scrollLeft > 4); bar.classList.toggle('more-r', bar.scrollLeft + bar.clientWidth < bar.scrollWidth - 4); };
+      bar.addEventListener('scroll', edges, { passive: true });
+      new ResizeObserver(() => { place(); edges(); }).observe(bar);
+      let cur = Math.max(0, btns.findIndex((b) => b.getAttribute('aria-selected') === 'true'));
+      const show = (n, follow) => {
+        cur = (n + btns.length) % btns.length; const k = btns[cur].dataset.k;
+        btns.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.k === k))); imgs.forEach((i) => i.classList.toggle('on', i.dataset.k === k)); caps.forEach((c) => (c.hidden = c.dataset.k !== k));
+        num.textContent = (cur + 1) + ' / ' + btns.length; place();
+        if (follow && bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: btns[cur].offsetLeft - (bar.clientWidth - btns[cur].offsetWidth) / 2, behavior: still ? 'auto' : 'smooth' });
+      };
+      show(cur);
+      btns.forEach((b, n) => {
+        b.addEventListener('click', () => show(n, true));
+        b.addEventListener('keydown', (e) => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; show(n + d, true); btns[cur].focus(); });
+      });
+      const [prev, next] = nav.querySelectorAll('.pf-step');
+      prev.addEventListener('click', () => show(cur - 1, true));
+      next.addEventListener('click', () => show(cur + 1, true));
+      // swipe across the screen to move between screens
+      const view = box.querySelector('.pf-view'); let x0 = null, y0 = 0;
+      view.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+      view.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) show(cur + (dx < 0 ? 1 : -1), true); }, { passive: true });
+      // load the hidden screens once the box is near, so switching is instant
+      new IntersectionObserver(([e], io) => { if (e.isIntersecting) { imgs.forEach((i) => (i.loading = 'eager')); io.disconnect(); } }, { rootMargin: '400px' }).observe(box);
+    });
+  </script>
   <script src="../theme.js?v=5"></script>
   <script src="../header.js?v=17"></script>
+  <script>
+    // the story animates in as you read, like the other case studies
+    (() => {
+      if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      document.documentElement.classList.add('rh-motion');
+      const els = document.querySelectorAll('.pf :is(.sc-shot, .rh-panel, .rh-rows > div, .rh-map li, .rh-quotecard, .clips, .rh-tablewrap, .rh-stats li, .pf-tabs, .pf-board li, .pf-count, .pf-lock, .rh-checks, .pf-voices), .pf-owned');
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('rv-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+      els.forEach((n) => io.observe(n));
+    })();
+  </script>
+  <style>
+    /* Partner Dashboard: page-only parts */
+    .pd-ia svg { width: 100%; height: auto; }
+    .pd-ia .t text { font-size: 15px; }
+    .pd-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 18px 0 22px; }
+    .pd-pair .pf-shot { margin: 0; }
+    .pd-pair.tall { max-width: 640px; }
+    .pd-path { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .pd-path5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .pd-ills { list-style: none; margin: 16px 0 24px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .pd-ills li { border-radius: 14px; overflow: hidden; background: #fff; border: 1px solid #e3e0d7; transition: transform .3s cubic-bezier(.3, 1.4, .5, 1), box-shadow .3s; }
+    .pd-ills li:nth-child(1) { transform: rotate(-1.2deg); } .pd-ills li:nth-child(3) { transform: rotate(1deg); }
+    .pd-ills li:hover { transform: rotate(0) translateY(-4px); box-shadow: 0 16px 28px -18px rgba(20, 17, 28, .45); }
+    .pd-ills img { display: block; width: 100%; height: auto; }
+    .pd-trio { max-width: 680px; align-items: start; }
+    .pd-stack { display: grid; gap: 16px; }
+    .pd-stack .pf-shot { margin: 0; }
+    .pd-kit { --k-ink: #1f2433; --k-mute: #6b7180; --k-line: #e6e8ef; --k-blue: #3d63f2; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; margin: 20px 0 24px; padding: 18px; border-radius: 18px; background: #f3f4f7; border: 1px solid #e3e0d7; color: var(--k-ink); font-family: var(--sans); }
+    .pd-card { background: #fff; border-radius: 12px; border: 1px solid var(--k-line); padding: 14px 16px; box-shadow: 0 1px 2px rgba(20, 24, 40, .04); transition: box-shadow .25s, transform .25s; }
+    .pd-card:hover { box-shadow: 0 8px 24px rgba(20, 24, 40, .08); transform: translateY(-2px); }
+    .pd-cap { margin: 0 0 10px; font: 600 .72rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--k-mute); }
+    .pd-stats { grid-column: 1 / -1; }
+    .pd-statrow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .pd-stat { display: flex; align-items: center; gap: 12px; padding: 4px 10px; border-left: 1px solid var(--k-line); }
+    .pd-stat:first-child { border-left: 0; }
+    .pd-stat small { display: block; font-size: .78rem; color: var(--k-mute); }
+    .pd-stat b { font: 600 1.35rem/1.2 var(--sans); font-variant-numeric: tabular-nums; }
+    .pd-ico { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 10px; }
+    .pd-ico svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .pd-ico.g { background: #e5f7ec; color: #23a35a; } .pd-ico.y { background: #fff6d9; color: #d7a400; } .pd-ico.r { background: #fde8e8; color: #d6453d; }
+    .pd-stat:hover .pd-ico { animation: pd-bob .5s ease; }
+    @keyframes pd-bob { 40% { transform: translateY(-3px) rotate(-4deg); } }
+    .pd-chart { grid-column: span 4; }
+    .pd-chead { display: flex; justify-content: space-between; align-items: center; }
+    .pd-seg { display: inline-flex; gap: 4px; }
+    .pd-seg button { display: grid; place-items: center; width: 28px; height: 26px; border-radius: 6px; border: 1px solid var(--k-line); background: #fff; color: var(--k-mute); cursor: pointer; transition: border-color .2s, color .2s, background .2s; }
+    .pd-seg button[aria-checked="true"] { border-color: var(--k-blue); color: var(--k-blue); background: #eef2ff; }
+    .pd-seg svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .pd-plot { max-width: 400px; margin: 6px auto 0; }
+    .pd-plot svg { display: block; width: 100%; height: auto; overflow: visible; }
+    .pd-bars rect { fill: #ffd21f; transform-box: fill-box; transform-origin: bottom; transition: transform .45s cubic-bezier(.3, 1.4, .5, 1), opacity .3s; }
+    .pd-bars rect:nth-child(2) { transition-delay: .04s; } .pd-bars rect:nth-child(3) { transition-delay: .08s; } .pd-bars rect:nth-child(4) { transition-delay: .12s; } .pd-bars rect:nth-child(5) { transition-delay: .16s; } .pd-bars rect:nth-child(6) { transition-delay: .2s; }
+    .pd-bars rect:hover { fill: #f2b900; }
+    .pd-line { fill: none; stroke: #ffc400; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset .7s ease .1s; }
+    .pd-dots circle { fill: #fff; stroke: #ffc400; stroke-width: 2.5; opacity: 0; transition: opacity .3s .5s; }
+    .pd-plot[data-v="line"] .pd-bars rect { transform: scaleY(0); opacity: 0; }
+    .pd-plot[data-v="line"] .pd-line { stroke-dashoffset: 0; }
+    .pd-plot[data-v="line"] .pd-dots circle { opacity: 1; }
+    .pd-status { grid-column: span 2; display: grid; align-content: start; }
+    .pd-chip { justify-self: start; display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px; border: 1.5px solid #23a35a; background: #fff; color: #1d7c45; font: 600 .85rem/1 var(--sans); cursor: pointer; transition: border-color .25s, color .25s, background .25s; }
+    .pd-chip i { width: 8px; height: 8px; border-radius: 50%; background: #23a35a; box-shadow: 0 0 0 0 rgba(35, 163, 90, .5); animation: pd-pulse 1.8s infinite; transition: background .25s; }
+    .pd-chip[aria-pressed="false"] { border-color: #b9bdc8; color: #5d6372; }
+    .pd-chip[aria-pressed="false"] i { background: #9aa0ad; animation: none; }
+    @keyframes pd-pulse { 70% { box-shadow: 0 0 0 7px rgba(35, 163, 90, 0); } 100% { box-shadow: 0 0 0 0 rgba(35, 163, 90, 0); } }
+    .pd-hint { margin: 10px 0 0; font-size: .85rem; line-height: 1.45; color: var(--k-mute); }
+    .pd-types { grid-column: span 3; }
+    .pd-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pd-pills button { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--k-line); background: #fff; color: var(--k-ink); font: 500 .85rem/1 var(--sans); cursor: pointer; transition: background .2s, border-color .2s, color .2s, transform .15s; }
+    .pd-pills button::before { content: ""; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid currentColor; box-sizing: border-box; transition: border-width .2s; }
+    .pd-pills button:active { transform: scale(.96); }
+    .pd-pills button[aria-checked="true"] { background: #eef2ff; border-color: #eef2ff; color: var(--k-blue); }
+    .pd-pills button[aria-checked="true"]::before { border-width: 3.5px; }
+    .pd-faq { grid-column: span 3; }
+    .pd-faq summary { list-style: none; display: flex; justify-content: space-between; gap: 12px; align-items: center; font-weight: 600; font-size: .95rem; cursor: pointer; }
+    .pd-faq summary::-webkit-details-marker { display: none; }
+    .pd-faq summary i { position: relative; flex: none; width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--k-mute); }
+    .pd-faq summary i::before, .pd-faq summary i::after { content: ""; position: absolute; left: 4px; right: 4px; top: 50%; height: 1.5px; margin-top: -.75px; background: var(--k-mute); transition: transform .25s; }
+    .pd-faq summary i::after { transform: rotate(90deg); }
+    .pd-faq details[open] summary i::after { transform: rotate(0); }
+    .pd-faq details p { margin: 8px 0 0; font-size: .88rem; line-height: 1.5; color: var(--k-mute); animation: pd-in .3s ease; }
+    @keyframes pd-in { from { opacity: 0; transform: translateY(-4px); } }
+    .pd-kit button:focus-visible, .pd-faq summary:focus-visible { outline: 2px solid var(--k-blue); outline-offset: 2px; }
+    html[data-theme="dark"] .pd-kit { background: #e9ebf0; border-color: #3a3a44; }
+    @media (prefers-reduced-motion: reduce) { .pd-kit *, .pd-kit *::before, .pd-kit *::after { animation: none !important; transition: none !important; } }
+    @media (max-width: 760px) {
+      .pd-kit { grid-template-columns: 1fr; padding: 12px; }
+      .pd-kit > .pd-card { grid-column: auto; }
+      .pd-statrow { grid-template-columns: 1fr; }
+      .pd-stat { border-left: 0; border-top: 1px solid var(--k-line); padding: 10px 0 4px; }
+      .pd-stat:first-child { border-top: 0; padding-top: 0; }
+      .pd-pair { grid-template-columns: 1fr; }
+      .pd-pair.tall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .pd-path, .pd-path5 { grid-template-columns: 1fr; }
+      .pd-ills { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .pd-ia .t text { font-size: 17px; }
+    }
+  </style>
+  <script>
+    // Partner Dashboard component kit: the parts behave like they do in the product
+    (() => {
+      const kit = document.querySelector('.pd-kit'); if (!kit) return;
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      // chart card: bars or a line
+      const plot = kit.querySelector('.pd-plot');
+      kit.querySelectorAll('.pd-seg button').forEach((b, _, all) => b.addEventListener('click', () => {
+        all.forEach((x) => x.setAttribute('aria-checked', String(x === b))); plot.dataset.v = b.dataset.v;
+      }));
+      // radio groups move with arrow keys
+      const radios = (sel) => kit.querySelectorAll(sel).forEach((g) => {
+        const bs = [...g.querySelectorAll('[role="radio"]')];
+        const pick = (b) => { bs.forEach((x) => { x.setAttribute('aria-checked', String(x === b)); x.tabIndex = x === b ? 0 : -1; }); };
+        bs.forEach((b, i) => { b.tabIndex = b.getAttribute('aria-checked') === 'true' ? 0 : -1;
+          b.addEventListener('click', () => pick(b));
+          b.addEventListener('keydown', (e) => { const d = ['ArrowRight', 'ArrowDown'].includes(e.key) ? 1 : ['ArrowLeft', 'ArrowUp'].includes(e.key) ? -1 : 0; if (!d) return; e.preventDefault(); const n = bs[(i + d + bs.length) % bs.length]; n.click(); n.focus(); });
+        });
+      });
+      radios('.pd-pills'); radios('.pd-seg');
+      // status chip: active or inactive, explained underneath like the help sheet
+      const chip = kit.querySelector('.pd-chip'), hint = kit.querySelector('.pd-hint');
+      chip.addEventListener('click', () => {
+        const on = chip.getAttribute('aria-pressed') !== 'true';
+        chip.setAttribute('aria-pressed', String(on)); chip.querySelector('span').textContent = on ? 'Active' : 'Inactive';
+        hint.textContent = on ? 'You are active and generating revenue.' : 'Your partnership is dormant. Contact partner support to reactivate it.';
+      });
+      // summary numbers count up when the kit scrolls into view
+      if (still || !('IntersectionObserver' in window)) return;
+      const nums = [...kit.querySelectorAll('.pd-stat b')];
+      nums.forEach((b) => { b.style.minWidth = b.offsetWidth + 'px'; });
+      new IntersectionObserver(([e], io) => { if (!e.isIntersecting) return; io.disconnect();
+        plot.dataset.v = 'line'; setTimeout(() => { plot.dataset.v = kit.querySelector('.pd-seg [aria-checked="true"]').dataset.v; }, 30);
+        const t0 = performance.now();
+        const tick = (t) => { const p = Math.min(1, (t - t0) / 1100), ez = 1 - Math.pow(1 - p, 3);
+          nums.forEach((b) => { const to = +b.dataset.to, v = to * ez; b.textContent = (b.dataset.pre || '') + (to % 1 ? v.toFixed(2) : Math.round(v)) + (b.dataset.post || ''); });
+          if (p < 1) requestAnimationFrame(tick); };
+        requestAnimationFrame(tick);
+      }, { threshold: .4 }).observe(kit);
+    })();
+  </script>
 </body>
 </html>

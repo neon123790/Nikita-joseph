@@ -2984,3 +2984,5 @@ html[data-theme="dark"] .viewer-bar button { color: #ece8e1 !important; }
 html[data-theme="dark"] .viewer-bar .v-close { background-color: #ffd65a !important; color: #1c1b20 !important; border-color: #ffd65a !important; }
 html[data-theme="dark"] .v-count { color: #c9c4cf !important; }
 html[data-theme="dark"] .viewer-bar .v-close:focus-visible { outline-color: #ffd65a !important; }
+/* career: bullet dots visible in dark mode (the auto-converted colour matched the background) */
+html[data-theme="dark"] .xp-roles ul li::before, html[data-theme="dark"] .xp-main .xp-r ul li::before, html[data-theme="dark"] .xp-vol ul li::before { background-color: #9d97a8 !important; }

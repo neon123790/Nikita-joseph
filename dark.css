@@ -2970,3 +2970,5 @@ html[data-theme="dark"] .nda-content .cp-ps-sub { color: #aaa5b3 !important; }
 html[data-theme="dark"] .cp-ps-tag { color: #9a95a3 !important; }
 html[data-theme="dark"] .nda-content .cp-ps-card .cp-ps-cols li { color: #cfcad6 !important; }
 html[data-theme="dark"] .cp-ps-card .cp-ps-cols dt { border-bottom-color: color-mix(in srgb, var(--a) 30%, transparent) !important; }
+/* Cockpit "Show numbers": the pressed button turns light in dark mode, so its label and lock go dark */
+html[data-theme="dark"] .pf-lock-btn[aria-pressed="true"] { background-color: #f1ede6 !important; color: #1c1b20 !important; border-color: #f1ede6 !important; }

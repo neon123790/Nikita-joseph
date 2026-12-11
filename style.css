@@ -8474,3 +8474,11 @@ dialog.aws-art .aws-info h3 { font-size: 28px; }
 .cp-ps .cp-ps-tag b { background-color: color-mix(in srgb, var(--a) 80%, #000) !important; }
 /* contents page: chapter numbers dark enough to read on the cream paper */
 .book .toc-n { color: #635e6e !important; }
+/* Cockpit mobile screens: wrap into a grid on small screens so all five show, no sideways scrolling */
+@media (max-width: 760px) {
+  .pf .pf-phones.pf-phones5 { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 12px; overflow: visible !important; scroll-snap-type: none; padding: 2px 0 8px; }
+  .pf .pf-phones.pf-phones5 .pf-phone { flex: none !important; width: auto !important; }
+}
+@media (max-width: 480px) {
+  .pf .pf-phones.pf-phones5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

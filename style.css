@@ -8498,3 +8498,6 @@ dialog.aws-art .aws-info h3 { font-size: 28px; }
 /* phones: two-line buttons get room around the text, and wrapped quote captions get normal line spacing */
 @media (max-width: 560px) { .ul-cta a.btn.btn-primary { height: auto !important; padding-block: 11px !important; line-height: 1.35 !important; text-wrap: balance; } }
 .rh-quotecard footer { line-height: 1.5; }
+/* phones, home and career: no single word left alone on a heading's last line; the odd photo on the board sits in the middle */
+@media (max-width: 700px) { main :is(#feedback-title, #art-title, #extras-title) { text-wrap: balance; } }
+@media (max-width: 600px) { .board3 .pinned .pol:last-child:nth-child(odd) { grid-column: 1 / -1 !important; justify-self: center !important; width: calc((100% - 14px) / 2) !important; } }

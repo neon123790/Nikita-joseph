@@ -8482,3 +8482,19 @@ dialog.aws-art .aws-info h3 { font-size: 28px; }
 @media (max-width: 480px) {
   .pf .pf-phones.pf-phones5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* tables stack as cards on phones: each cell shows its column name (data-l) above the value, so nothing needs sideways scrolling */
+@media (max-width: 700px) {
+  .rh-tablewrap .rh-stack { display: block; min-width: 0 !important; }
+  .rh-tablewrap .rh-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .rh-tablewrap .rh-stack :is(tbody, tr, tbody th, td) { display: block; width: auto; border: 0; }
+  .rh-tablewrap .rh-stack tr { padding: 14px 16px; }
+  .rh-tablewrap .rh-stack tr + tr { border-top: 1px solid rgba(128, 122, 140, .35); }
+  .rh-tablewrap .rh-stack tbody th { padding: 0 0 4px; font-size: 1rem; }
+  .rh-tablewrap .rh-stack td { padding: 4px 0; background: none; }
+  .rh-tablewrap .rh-stack td::before { content: attr(data-l); display: block; font: 700 .75rem/1.5 var(--sans); opacity: .8; }
+  .rh-tablewrap .rh-stack.rh-two td::before { content: none; }
+}
+/* phones: two-line buttons get room around the text, and wrapped quote captions get normal line spacing */
+@media (max-width: 560px) { .ul-cta a.btn.btn-primary { height: auto !important; padding-block: 11px !important; line-height: 1.35 !important; text-wrap: balance; } }
+.rh-quotecard footer { line-height: 1.5; }
